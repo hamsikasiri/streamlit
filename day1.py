@@ -1,0 +1,18 @@
+import streamlit as st
+import time
+st.title("hello ds")
+st.write([1,2,3,4,5])
+st.header("this is a header")
+st.subheader("this is asubheader")
+st.text_input("Enter some text")
+st.number_input("Enter a number",step=1)
+st.markdown("#This is markdown header")
+st.markdown("## This is markdown subheader")
+st.markdown("### This is a markdown subsubheader")
+st.markdown("*world cup*")
+st.markdown("italic")
+st.checkbox("check me out")
+st.text_area("Enter a long text")
+st.radio("Choose an option",["option 1","option 2","option 3,"])
+num=st.selectbox("select an option",["option A","option B","option c"])
+st.write(f"You selected: {num}")
